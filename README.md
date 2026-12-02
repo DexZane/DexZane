@@ -23,43 +23,6 @@
 
 ---
 
-### 研究方向
-
-<table>
-  <thead>
-    <tr>
-      <th width="50%" align="left">目标感知与细粒度识别</th>
-      <th width="50%" align="left">时序解译与地学应用</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td valign="top">
-        <p><img src="https://img.shields.io/badge/方向-旋转框检测_OBB-FF5252?style=flat-square" /></p>
-        <ul>
-          <li>高分辨率遥感图像倾斜与密集排列目标精准定位</li>
-        </ul>
-        <p><img src="https://img.shields.io/badge/方向-弱小目标增强-FF7A00?style=flat-square" /></p>
-        <ul>
-          <li>多尺度特征融合与复杂背景弱小目标高召回提取</li>
-        </ul>
-      </td>
-      <td valign="top">
-        <p><img src="https://img.shields.io/badge/方向-变化检测_CD-00B0FF?style=flat-square" /></p>
-        <ul>
-          <li>双时相/多时相遥感地表动态演变与伪变化过滤</li>
-        </ul>
-        <p><img src="https://img.shields.io/badge/方向-地表覆盖_LULC-7C4DFF?style=flat-square" /></p>
-        <ul>
-          <li>大区域自动化土地覆盖制图与精细语义分割</li>
-        </ul>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
----
-
 ### 代表项目
 
 <div align="center">
